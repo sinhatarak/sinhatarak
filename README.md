@@ -7,7 +7,7 @@
 
 - 📝 I regularly write articles on [www.sreops.co](www.sreops.co)
 
-- 💬 Ask me about **SRE, DevOps, GCP, AWS**
+- 💬 Ask me about **SRE, Kubernates, System Engineering, DevOps, GCP, AWS**
 
 - 📫 How to reach me **taraksinha09@gmail.com**
 
