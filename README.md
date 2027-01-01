@@ -1,23 +1,63 @@
-<h1 align="center">Hi 👋, I'm Tarak Nath Sinha</h1>
-<h3 align="center">Dynamic Site Reliability Engineer and DevOps Lead with 15+ years of experience in system engineering, optimizing, and automating large-scale infrastructures. Expertise in cloud platforms (AWS, GCP, OpenStack), Kubernetes, Docker, CI/CD pipelines, Terraform, and scripting (Python, Shell). Proven track record in driving reliability, reducing downtime, and leading high-performing teams at Red Hat, Walmart Labs, and PhonePe. Certified Red Hat Architect committed to delivering scalable, resilient, and efficient solutions in fast-paced environments.</h3>
+# Hi, I'm Tarak Nath Sinha 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sinhatarak&label=Profile%20views&color=0e75b6&style=flat" alt="sinhatarak" /> </p>
+### Platform Architect | Platform Engineering | Site Reliability Engineering
 
-<p align="left"> <a href="https://twitter.com/taraks5" target="blank"><img src="https://img.shields.io/twitter/follow/taraks5?logo=twitter&style=for-the-badge" alt="taraks5" /></a> </p>
+I am a technology leader with **15+ years of experience** designing, building and operating scalable, resilient and secure enterprise infrastructure and cloud-native platforms.
 
-- 📝 I regularly write articles on [www.sreops.co](www.sreops.co)
+Currently working as a **Platform Architect**, I focus on platform engineering, infrastructure modernization, Internal Developer Platforms (IDPs), Kubernetes ecosystems, automation and distributed systems.
 
-- 💬 Ask me about **SRE, Kubernates, System Engineering, DevOps, GCP, AWS**
+My passion is bridging **software engineering, infrastructure architecture and platform operations** to build self-service platforms that improve developer productivity, reliability, security and operational efficiency.
 
-- 📫 How to reach me **taraksinha09@gmail.com**
+### 🚀 What I Work On
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/taraks5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="taraks5" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/taraksinha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="taraksinha" height="30" width="40" /></a>
-</p>
+- **Platform Engineering & IDP:** Building Internal Developer Platforms using Backstage, Crossplane and automation.
+- **Cloud & Infrastructure:** Private cloud, public cloud, hybrid infrastructure and infrastructure as code.
+- **Kubernetes Ecosystem:** Kubernetes, Red Hat OpenShift, KubeVirt and cloud-native infrastructure.
+- **SRE & Reliability:** Observability, SLOs, incident management, resilience engineering and distributed systems.
+- **Cloud-Native Security:** Cilium, Tetragon, Kubernetes security and platform governance.
+- **AI-Driven Engineering:** Exploring agentic AI for platform automation and developer self-service.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://www.vagrantup.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/vagrantup/vagrantup-icon.svg" alt="vagrant" width="40" height="40"/> </a> </p>
+### 🛠️ Technology Interests
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=sinhatarak&show_icons=true&locale=en&layout=compact" alt="sinhatarak" /></p>
+| Domain | Technologies |
+|---|---|
+| Containers & Orchestration | Kubernetes, OpenShift, KubeVirt |
+| Platform Engineering | Backstage, Crossplane |
+| Networking & Security | Cilium, Tetragon, Istio |
+| Cloud | AWS, GCP, OpenStack |
+| Infrastructure Automation | Terraform, Ansible |
+| Programming & Scripting | Python, Bash |
+| Observability | Prometheus, Grafana |
+| CI/CD & GitOps | GitHub Actions, Argo CD |
+
+### 🏗️ What I Believe In
+
+- Infrastructure should be consumed as a product.
+- Developer experience is a critical platform capability.
+- Reliability and security must be built into architecture.
+- Automation should eliminate repetitive operational work.
+- Platforms should enable developers through self-service and guardrails.
+
+### 📚 Certifications
+
+- CNCF Kubestronaut
+- Red Hat Certified Architect (RHCA)
+- AWS Certified Solutions Architect – Associate
+
+### ✍️ Technical Writing & Knowledge Sharing
+
+I share practical engineering knowledge, architecture concepts, hands-on labs and technical tutorials through:
+
+🌐 **[SREOPS – Platform Engineering & Architecture](https://www.sreops.co)**
+
+Topics include Kubernetes, OpenShift, KubeVirt, SRE, cloud-native infrastructure, networking, security and platform engineering.
+
+### 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/taraksinha/)
+- 💻 [GitHub](https://github.com/sinhatarak)
+- 🌐 [SREOPS](https://www.sreops.co)
+
+---
+
+*Building reliable platforms. Empowering developers. Engineering the future of cloud-native infrastructure.*
